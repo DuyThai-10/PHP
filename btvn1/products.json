@@ -1,0 +1,32 @@
+[
+    {
+        "id": "1",
+        "ten": "Áo dài thêu họa tiết vtc",
+        "gia": 122000,
+        "hinh": "anh1.jpg"
+    },
+    {
+        "id": "2",
+        "ten": "Áo dài truyền thống",
+        "gia": 400000,
+        "hinh": "anh1.jpg"
+    },
+    {
+        "id": "3",
+        "ten": "Áo dài",
+        "gia": 350000,
+        "hinh": "anh1.jpg"
+    },
+    {
+        "id": "4",
+        "ten": "Áo dài hiện đại",
+        "gia": 564000,
+        "hinh": "anh1.jpg"
+    },
+    {
+        "id": "5",
+        "ten": "áo ngắn",
+        "gia": 30000,
+        "hinh": "anh1.jpg"
+    }
+]
